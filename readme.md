@@ -2,13 +2,7 @@
 
 
 > **Advanced uncertainty-aware attention mechanism achieving 96.33% accuracy in pneumonia detection from chest X-rays**
-
-**📄 Paper Status:** Under review at **IEEE CICT 2025**  
-**Title:** *Uncertainty-Aware Attention Mechanism for Pneumonia Detection Using Chest X-Rays*  
-**Authors:** Archana W. Bhade, Smita M. Chavan, Rugved Rajesh Chandekar, Dnyanesh Milind Deshmukh, Aditya Keshav Magar
-
----
-
+> 
 ## 🚀 Key Highlights
 
 - **🏅 96.33% Accuracy** with 99.42% ROC-AUC on chest X-ray classification
